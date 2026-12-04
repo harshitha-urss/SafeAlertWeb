@@ -46,12 +46,22 @@ ul li {
 .btn {
     display: inline-block;
     margin: 10px;
-    padding: 12px 25px;
-    background: cyan;
-    color: black;
+    padding: 12px 28px;
+    background: #1428ff;
+    color: white;
+    border: 3px solid white;
+    border-radius: 9px;
     text-decoration: none;
-    border-radius: 8px;
     font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #0015cc;
+    color: white;
+    transform: translateY(-2px);
 }
 
 footer {
