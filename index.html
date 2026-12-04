@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SafeAlert is a concept prototype for smart emergency reporting, user authentication and administrator verification.">
-    <title>SafeAlert – Smart Emergency Reporting System</title>
+    <meta name="description" content="SafeAlert – a smart emergency reporting prototype featuring user authentication, alert submission and administrator review.">
+    <title>SafeAlert | Smart Emergency Reporting System</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -14,129 +14,146 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
 
-    <!-- HERO -->
-    <header class="hero">
-        <div class="hero-content">
-            <p class="project-label">Emergency Reporting Platform</p>
-            <h1>SafeAlert: Smart Emergency Reporting System</h1>
-            <p class="hero-description">
-                A web-based prototype designed to simplify emergency reporting
-                through user authentication, alert submission and administrator review.
-            </p>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#top" class="brand">Safe<span>Alert</span></a>
 
-            <a href="https://github.com/harshitha-urss/SafeAlertWeb"
-               class="btn"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Source Code
-            </a>
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#features">Features</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#future">Future Scope</a>
+                <a href="#technology">Technology</a>
+            </div>
         </div>
-    </header>
+    </nav>
 
     <main>
 
-        <!-- DISCLAIMER -->
-        <section class="disclaimer">
+        <!-- HERO -->
+        <header class="hero">
+            <div class="container hero-content">
+
+                <div class="project-disclaimer">
+                    <strong>Educational Prototype — Not for Real Emergencies</strong>
+                    <p>
+                        SafeAlert is a demonstration project and is not connected
+                        to official emergency services or government authorities.
+                    </p>
+                </div>
+
+                <p class="project-label">
+                    Emergency Reporting Platform
+                </p>
+
+                <h1>
+                    SafeAlert
+                    <span>Smart Emergency Reporting System</span>
+                </h1>
+
+                <p class="hero-description">
+                    A web-based prototype designed to simplify emergency reporting
+                    through user authentication, structured alert submission
+                    and administrator-level review.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="https://github.com/harshitha-urss/SafeAlertWeb"
+                       class="btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Source Code
+                    </a>
+
+                    <a href="https://safealertwebonline.onrender.com/"
+                       class="btn btn-secondary"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Explore Live Application
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>SQLite</span>
+                    <span>Emergency Reporting</span>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section id="overview">
             <div class="container">
-                <h2>Disclaimer</h2>
+                <p class="section-label">01 / Project Overview</p>
+                <h2>Making Emergency Reporting More Structured</h2>
+
                 <p>
-                    SafeAlert is a concept prototype developed for educational
-                    and demonstration purposes. It is not connected to official
-                    government authorities or emergency services and must not
-                    be used for real-life emergency reporting.
+                    SafeAlert explores how a centralised web platform can support
+                    the submission and administrative review of emergency reports.
+                    The prototype combines user authentication, alert submission
+                    and record storage in a straightforward digital workflow.
                 </p>
             </div>
         </section>
 
         <!-- PROBLEM STATEMENT -->
-        <section>
+        <section class="section-alt" id="problem">
             <div class="container">
+                <p class="section-label">02 / The Challenge</p>
                 <h2>Problem Statement</h2>
+
                 <p>
                     During emergencies, delays in reporting and difficulties
                     in verifying information can affect response coordination.
-                    SafeAlert explores how a centralised web platform can support
-                    structured emergency alert submission and administrator-level
-                    review through a simple digital workflow.
-                </p>
-            </div>
-        </section>
-
-        <!-- DEMO VIDEO -->
-        <section class="section-alt">
-            <div class="container">
-                <h2>Project Demonstration</h2>
-                <p class="section-description">
-                    Watch the demonstration of the SafeAlert prototype and its
-                    emergency reporting workflow.
+                    A structured reporting interface can help organise incoming
+                    information and make submitted records accessible for review.
                 </p>
 
-                <div class="video-box">
-                    <iframe
-                        src="https://www.youtube.com/embed/moL1lXRAn1c"
-                        title="SafeAlert Project Demonstration"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen>
-                    </iframe>
-                </div>
-            </div>
-        </section>
-
-        <!-- LIVE WEBSITE -->
-        <section>
-            <div class="container">
-                <h2>Live Application</h2>
                 <p>
-                    Explore the deployed SafeAlert prototype and its available
-                    demonstration workflow.
+                    SafeAlert demonstrates this concept through a web-based
+                    reporting platform with user access, emergency record
+                    submission and an administrator-facing review interface.
                 </p>
+            </div>
+        </section>
 
-                <a class="btn"
-                   href="https://safealertwebonline.onrender.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Open Live Website
-                </a>
+        <!-- INSPIRATION -->
+        <section id="inspiration">
+            <div class="container">
+                <p class="section-label">03 / Project Motivation</p>
+                <h2>Inspiration Behind SafeAlert</h2>
 
-                <div class="demo-credentials">
-                    <h3>Demo Login Credentials</h3>
-                    <p><strong>Username:</strong> demo</p>
-                    <p><strong>Password:</strong> demo123</p>
-                    <p class="hosting-note">
-                        The first request may take approximately 30–50 seconds
-                        because the application uses free-tier Render hosting.
+                <div class="inspiration-card">
+                    <p>
+                        SafeAlert was inspired by a real-life medical emergency
+                        involving my grandfather. That experience made me realise
+                        the importance of accessible emergency reporting and
+                        reliable information handling.
+                    </p>
+
+                    <p>
+                        The project explores how a digital reporting platform
+                        can organise incoming alerts and provide an administrator
+                        with a structured review process.
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- INSPIRATION -->
-        <section class="section-alt">
-            <div class="container">
-                <h2>Inspiration</h2>
-                <p>
-                    SafeAlert was inspired by a real-life medical emergency
-                    involving my grandfather. That experience made me realise
-                    the importance of accessible emergency reporting and
-                    reliable information handling.
-                </p>
-                <p>
-                    The project explores how a digital reporting platform can
-                    organise incoming alerts and provide an administrator with
-                    a structured review process.
-                </p>
-            </div>
-        </section>
-
         <!-- FEATURES -->
-        <section>
+        <section class="section-alt" id="features">
             <div class="container">
-                <h2>Core Features</h2>
+                <p class="section-label">04 / Core Capabilities</p>
+                <h2>What SafeAlert Demonstrates</h2>
+
                 <p class="section-description">
-                    The prototype demonstrates the following application capabilities.
+                    The prototype brings together essential components
+                    of a web-based emergency reporting workflow.
                 </p>
 
                 <div class="feature-grid">
@@ -145,8 +162,8 @@
                         <span class="feature-number">01</span>
                         <h3>Emergency Alert Submission</h3>
                         <p>
-                            Provides a web interface for users to create and
-                            submit emergency alerts.
+                            Provides a web interface for users to create
+                            and submit emergency alerts.
                         </p>
                     </article>
 
@@ -154,8 +171,8 @@
                         <span class="feature-number">02</span>
                         <h3>User Authentication</h3>
                         <p>
-                            Includes an authentication mechanism to control
-                            access to the application.
+                            Includes an authentication mechanism
+                            to control access to the application.
                         </p>
                     </article>
 
@@ -163,8 +180,8 @@
                         <span class="feature-number">03</span>
                         <h3>Administrator Dashboard</h3>
                         <p>
-                            Provides an admin-facing interface for reviewing
-                            submitted emergency records.
+                            Provides an admin-facing interface for
+                            reviewing submitted emergency records.
                         </p>
                     </article>
 
@@ -172,7 +189,8 @@
                         <span class="feature-number">04</span>
                         <h3>Emergency Record Storage</h3>
                         <p>
-                            Uses SQLite for storing application emergency records.
+                            Uses SQLite to store the application's
+                            emergency records.
                         </p>
                     </article>
 
@@ -180,8 +198,8 @@
                         <span class="feature-number">05</span>
                         <h3>Web-Based Interface</h3>
                         <p>
-                            Offers a browser-accessible interface built with
-                            standard web technologies.
+                            Offers a browser-accessible interface
+                            built with standard web technologies.
                         </p>
                     </article>
 
@@ -189,8 +207,8 @@
                         <span class="feature-number">06</span>
                         <h3>Deployed Prototype</h3>
                         <p>
-                            Demonstrates deployment of the application using
-                            Render hosting.
+                            Demonstrates deployment of the application
+                            using Render hosting.
                         </p>
                     </article>
 
@@ -198,12 +216,15 @@
             </div>
         </section>
 
-        <!-- WORKING PROCESS -->
-        <section class="section-alt">
+        <!-- WORKFLOW -->
+        <section id="workflow">
             <div class="container">
+                <p class="section-label">05 / Application Workflow</p>
                 <h2>How SafeAlert Works</h2>
+
                 <p class="section-description">
-                    An overview of the prototype's reporting and administrative workflow.
+                    An overview of the prototype's reporting
+                    and administrative process.
                 </p>
 
                 <div class="process-grid">
@@ -237,10 +258,10 @@
 
                     <article class="process-step">
                         <span class="step-number">04</span>
-                        <h3>Admin Review</h3>
+                        <h3>Administrator Review</h3>
                         <p>
-                            An administrator accesses the dashboard to
-                            review the submitted emergency records.
+                            An administrator accesses the dashboard
+                            to review submitted emergency records.
                         </p>
                     </article>
 
@@ -248,28 +269,111 @@
             </div>
         </section>
 
-        <!-- FUTURE IMPROVEMENTS -->
-        <section>
+        <!-- PROJECT DEMONSTRATION -->
+        <section class="section-alt" id="demo">
             <div class="container">
-                <h2>Future Improvements</h2>
+                <p class="section-label">06 / Project Demonstration</p>
+                <h2>See SafeAlert in Action</h2>
+
                 <p class="section-description">
-                    Potential extensions that could expand the prototype's capabilities.
+                    Watch the demonstration of the prototype
+                    and its emergency reporting workflow.
+                </p>
+
+                <div class="video-box">
+                    <iframe
+                        src="https://www.youtube.com/embed/moL1lXRAn1c"
+                        title="SafeAlert Project Demonstration"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIVE APPLICATION -->
+        <section id="live-application">
+            <div class="container">
+                <p class="section-label">07 / Live Prototype</p>
+                <h2>Explore the Application</h2>
+
+                <p>
+                    Access the deployed SafeAlert prototype
+                    and explore its available demonstration workflow.
+                </p>
+
+                <a class="btn"
+                   href="https://safealertwebonline.onrender.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open SafeAlert Application
+                </a>
+
+                <div class="demo-credentials">
+                    <h3>Demo Login Credentials</h3>
+
+                    <p><strong>Username:</strong> demo</p>
+                    <p><strong>Password:</strong> demo123</p>
+
+                    <p class="hosting-note">
+                        The first request may take approximately 30–50 seconds
+                        because the application uses free-tier Render hosting.
+                    </p>
+                </div>
+
+                <p class="security-note">
+                    These credentials are provided for public demonstration only.
+                    Do not use personal or sensitive information in the prototype.
+                </p>
+            </div>
+        </section>
+
+        <!-- FUTURE SCOPE -->
+        <section class="section-alt" id="future">
+            <div class="container">
+                <p class="section-label">08 / Future Scope</p>
+                <h2>Potential Future Improvements</h2>
+
+                <p class="section-description">
+                    Possible extensions that could expand the prototype's
+                    capabilities beyond its current implementation.
                 </p>
 
                 <div class="improvement-grid">
-                    <div class="improvement-card">Live GPS Location Tracking</div>
-                    <div class="improvement-card">Emergency Category Classification</div>
-                    <div class="improvement-card">Vehicle Plate Detection with Mapping</div>
-                    <div class="improvement-card">Voice-Based Emergency Reporting</div>
-                    <div class="improvement-card">AI-Based False Alert Detection</div>
+                    <div class="improvement-card">
+                        Live GPS Location Tracking
+                    </div>
+
+                    <div class="improvement-card">
+                        Emergency Category Classification
+                    </div>
+
+                    <div class="improvement-card">
+                        Vehicle Plate Detection with Mapping
+                    </div>
+
+                    <div class="improvement-card">
+                        Voice-Based Emergency Reporting
+                    </div>
+
+                    <div class="improvement-card">
+                        AI-Based False Alert Detection
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- TECHNOLOGIES -->
-        <section class="section-alt">
+        <section id="technology">
             <div class="container">
+                <p class="section-label">09 / Technical Stack</p>
                 <h2>Technologies Used</h2>
+
+                <p class="section-description">
+                    The tools and technologies used to develop
+                    and deploy the SafeAlert prototype.
+                </p>
 
                 <div class="tech">
                     <span>Python</span>
@@ -285,44 +389,96 @@
         </section>
 
         <!-- HACKATHON -->
-        <section>
+        <section class="section-alt" id="hackathon">
             <div class="container">
-                <h2>Hackathon Achievement</h2>
-                <p>
-                    SafeAlert was developed during the
-                    <strong>Tech Innovation For Good Hackathon</strong>
-                    within a 24-hour development period.
-                </p>
+                <p class="section-label">10 / Hackathon Experience</p>
+                <h2>Tech Innovation For Good Hackathon</h2>
 
-                <a class="btn"
-                   href="https://devpost.com/software/safe-alert-smart-emergency-reporting"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Hackathon Submission
-                </a>
+                <div class="achievement-card">
+                    <h3>24-Hour Development Challenge</h3>
+
+                    <p>
+                        SafeAlert was developed during the
+                        <strong>Tech Innovation For Good Hackathon</strong>
+                        within a 24-hour development period.
+                    </p>
+
+                    <a class="btn"
+                       href="https://devpost.com/software/safe-alert-smart-emergency-reporting"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Hackathon Submission
+                    </a>
+                </div>
             </div>
         </section>
 
-        <!-- RESULTS -->
-        <section class="section-alt">
+        <!-- OUTCOMES -->
+        <section id="outcomes">
             <div class="container">
-                <h2>Project Outcomes</h2>
+                <p class="section-label">11 / Project Outcomes</p>
+                <h2>A Foundation for Structured Emergency Reporting</h2>
+
                 <p>
                     SafeAlert demonstrates a web-based emergency reporting
                     prototype combining user authentication, alert submission,
                     SQLite record storage and an administrator-facing review
-                    interface. Developed within a 24-hour hackathon, the project
-                    provides a foundation for exploring more advanced emergency
-                    reporting and verification capabilities.
+                    interface.
                 </p>
+
+                <p>
+                    Developed within a 24-hour hackathon, the project provides
+                    a foundation for exploring more advanced emergency reporting
+                    and verification capabilities.
+                </p>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="explore-section">
+            <div class="container">
+                <p class="section-label">Explore the Project</p>
+                <h2>Discover SafeAlert</h2>
+
+                <p>
+                    Explore the source code, review the implementation
+                    and learn more about the project.
+                </p>
+
+                <a href="https://github.com/harshitha-urss/SafeAlertWeb"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore Source Code
+                </a>
             </div>
         </section>
 
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <p>Developed by Harshitha M V | AI &amp; ML Engineer</p>
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <a href="#top" class="footer-brand">
+                Safe<span>Alert</span>
+            </a>
+
+            <p class="footer-author">HARSHITHA M V</p>
+
+            <p class="footer-project">
+                Smart Emergency Reporting System · Hackathon Project
+            </p>
+
+            <p class="footer-role">
+                AI Engineer | Generative AI | Machine Learning | Deep Learning
+            </p>
+
+            <a href="#top" class="back-to-top">
+                Back to top ↑
+            </a>
+
+        </div>
     </footer>
 
     <script src="script.js"></script>
